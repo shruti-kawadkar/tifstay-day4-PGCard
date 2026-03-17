@@ -1,0 +1,154 @@
+body{
+  margin: 0;
+  padding: 0;
+  background-color: #d6d6ee;
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a2e;
+  color:white;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  
+}
+.links ul a{
+  color: white;
+  text-decoration: none;
+}
+.links ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+.logo{
+  color: #e8580a;
+  font-size: 24px;
+}
+.links ul a:hover{
+    color: #e8580a;
+}
+.links ul li{
+  display: inline;
+}
+.hamburger{
+  display: none;
+}
+@media (max-width:760px)
+{
+  .hamburger{
+    display: block;
+  }
+  .links{
+    display: none;
+  }
+}
+
+.filter{
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  flex-wrap: wrap;
+
+ 
+}
+
+.filter select{
+  padding: 8px;
+  border-radius: 5px;
+ 
+}
+#selectheading{
+  font-size: 20px;
+
+  
+}
+
+.pggrid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.pgcard{
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+
+}
+.pgimg{
+  height:150px;
+  background-color: #ccc;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.location{
+  color: grey;
+}
+
+.price{
+  background-color: #d9a991;
+  border-radius: 5px;
+  padding: 5px 10px;
+  display: inline-block;
+  margin: 10px 0;
+  font-size: 14px;
+  font-weight: bold;
+  
+}
+.amenities{
+  background-color: #eee;
+  padding: 4px 8px;
+  border-radius: 15px;
+  margin: 3px;
+  font-size: 12px;
+  display: inline-block;
+}
+
+.pgcard button{
+  background-color: #1a1a2e;
+  color: white;
+    padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+.pgcard button:hover{
+  background-color: #e8580a;
+}
+
+.pgcard:hover{
+  transform:translateY(-4px);
+  box-shadow:0 5px 15px rgb(0,0,0,0.2 );
+}
+
+.img1{
+  width: 100%;
+  height:100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+@media(max-width:480px)
+{
+  .pggrid{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(min-width:481px)and(max-width:768px)
+{
+    .pggrid{
+      grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(min-width:769){
+  .pggrid{
+    grid-template-columns: repeat(auto-fill,minmax(280px, 1fr));
+  }
+}
